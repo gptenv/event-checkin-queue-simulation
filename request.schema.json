@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "desks": {
+      "minItems": 1,
+      "maxItems": 40,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "opens": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000000
+          }
+        },
+        "required": [
+          "id",
+          "opens"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "arrivals": {
+      "maxItems": 400,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "minute": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000000
+          },
+          "service_minutes": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 120
+          }
+        },
+        "required": [
+          "id",
+          "minute",
+          "service_minutes"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "desks",
+    "arrivals"
+  ],
+  "additionalProperties": false
+}

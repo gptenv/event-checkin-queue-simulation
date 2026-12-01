@@ -1,0 +1,57 @@
+{
+  "request": {
+    "desks": [
+      {
+        "id": "north",
+        "opens": 0
+      },
+      {
+        "id": "east",
+        "opens": 1
+      }
+    ],
+    "arrivals": [
+      {
+        "id": "A",
+        "minute": 0,
+        "service_minutes": 4
+      },
+      {
+        "id": "B",
+        "minute": 0,
+        "service_minutes": 2
+      },
+      {
+        "id": "C",
+        "minute": 1,
+        "service_minutes": 1
+      }
+    ]
+  },
+  "result": {
+    "visits": [
+      {
+        "id": "A",
+        "desk": "north",
+        "start": 0,
+        "end": 4,
+        "wait": 0
+      },
+      {
+        "id": "B",
+        "desk": "east",
+        "start": 1,
+        "end": 3,
+        "wait": 1
+      },
+      {
+        "id": "C",
+        "desk": "east",
+        "start": 3,
+        "end": 4,
+        "wait": 2
+      }
+    ],
+    "peak_wait_minutes": 2
+  }
+}
